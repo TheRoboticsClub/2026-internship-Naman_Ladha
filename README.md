@@ -12,7 +12,7 @@ This repository tracks my developer internship at JdeRobot.
 
 ### Project Scope
 
-During this internship, I am collaborating on JdeRobot's **RoboticsAcademy** and **RoboticsInfrastructure** projects, including local Docker/Windows setup, testing 3D circuits, and improving GPU-accelerated simulation workflows.
+During this internship, my primary role is **beta testing** JdeRobot's **RoboticsAcademy** and **RoboticsInfrastructure** releases—validating Docker setups on Windows/WSL 2, testing new exercises and 3D circuits, checking GPU rendering behavior, and reporting issues and feedback.
 
 JdeRobot is an international open-source organization in the fields of Robotics and Artificial Intelligence. The organization has three development lines:
 1. RoboticsAcademy
@@ -23,4 +23,4 @@ JdeRobot is an international open-source organization in the fields of Robotics 
 
 | Week | Dates | Summary | Update |
 | --- | --- | --- | --- |
-| Week 1 & 2 | Dec 2 – Dec 23, 2026 | Local Docker/WSL 2 setup, updated images, Monaco 3D circuit setup, and GPU rendering via D3D12 | [Week 1 & 2](weekly_updates/week01_02.md) |
+| Week 1 & 2 | Dec 2 – Dec 23, 2026 | Local test setup, beta testing latest RoboticsAcademy & Monaco 3D circuit, and WSL 2 GPU checks | [Week 1 & 2](weekly_updates/week01_02.md) |
