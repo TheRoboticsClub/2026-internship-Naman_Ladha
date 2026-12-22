@@ -12,7 +12,7 @@ This repository tracks my developer internship at JdeRobot.
 
 ### Project Scope
 
-During the internship, the work involves collaborating on JdeRobot's **RoboticsAcademy** and **RoboticsInfrastructure** ecosystem, starting with local developer environment setup on Windows/WSL 2 with Docker, testing the **Monaco 3D Circuit** (`issue-863-monaco-3d-circuit`), and enabling GPU-accelerated simulation rendering on Windows via Mesa D3D12.
+During this internship, I am collaborating on JdeRobot's **RoboticsAcademy** and **RoboticsInfrastructure** projects, including local Docker/Windows setup, testing 3D circuits, and improving GPU-accelerated simulation workflows.
 
 JdeRobot is an international open-source organization in the fields of Robotics and Artificial Intelligence. The organization has three development lines:
 1. RoboticsAcademy
@@ -23,5 +23,5 @@ JdeRobot is an international open-source organization in the fields of Robotics 
 
 | Week | Dates | Summary | Update |
 | --- | --- | --- | --- |
-| Week 1 | Dec 2 – Dec 15, 2026 | Local Developer Mode setup on Windows/WSL 2, Docker images, `common.zip`, React frontend build, and stack verification | [Week 1](weekly_updates/week01.md) |
-| Week 2 | Dec 16 – Dec 23, 2026 | Upgraded Docker images (ROS 2 Lyrical, Django 6.1.4), Monaco 3D circuit setup, GPU diagnosis, and Mesa D3D12 rendering | [Week 2](weekly_updates/week02.md) |
+| Week 1 | Dec 2 – Dec 15, 2026 | Local Developer Mode setup on Windows/WSL 2 with Docker | [Week 1](weekly_updates/week01.md) |
+| Week 2 | Dec 16 – Dec 23, 2026 | Updated Docker images, Monaco 3D circuit setup, and GPU rendering fix | [Week 2](weekly_updates/week02.md) |
