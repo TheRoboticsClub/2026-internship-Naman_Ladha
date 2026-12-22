@@ -23,5 +23,4 @@ JdeRobot is an international open-source organization in the fields of Robotics 
 
 | Week | Dates | Summary | Update |
 | --- | --- | --- | --- |
-| Week 1 | Dec 2 – Dec 15, 2026 | Local Developer Mode setup on Windows/WSL 2 with Docker | [Week 1](weekly_updates/week01.md) |
-| Week 2 | Dec 16 – Dec 23, 2026 | Updated Docker images, Monaco 3D circuit setup, and GPU rendering fix | [Week 2](weekly_updates/week02.md) |
+| Week 1 & 2 | Dec 2 – Dec 23, 2026 | Local Docker/WSL 2 setup, updated images, Monaco 3D circuit setup, and GPU rendering via D3D12 | [Week 1 & 2](weekly_updates/week01_02.md) |
