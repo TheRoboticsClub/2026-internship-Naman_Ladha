@@ -14,6 +14,14 @@ These first two weeks marked the start of my JdeRobot 2026 Internship. My main f
 - Set up and beta tested the **Monaco 3D circuit** (`RoboticsInfrastructure`) along with the Follow Line exercise.
 - Identified and diagnosed why JdeRobot showed CPU fallback on Windows/WSL 2, and verified hardware-accelerated OpenGL rendering via Mesa D3D12.
 
+## Demo Video
+
+<div align="center" style="margin: 20px 0;">
+  <iframe width="95%" height="480" src="https://www.youtube-nocookie.com/embed/4Jqo-wevGSo" title="JdeRobot Internship Week 1 & 2 Demo" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);"></iframe>
+</div>
+
+*Direct YouTube Link: [https://www.youtube.com/watch?v=4Jqo-wevGSo](https://www.youtube.com/watch?v=4Jqo-wevGSo)*
+
 ## Next Steps
 - Continue beta testing upcoming **RoboticsAcademy** releases and the Monaco 3D circuit.
 - Log bugs, environment quirks, and feedback, and share regular weekly updates.
