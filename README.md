@@ -24,3 +24,4 @@ JdeRobot is an international open-source organization in the fields of Robotics 
 | Week | Dates | Summary | Update |
 | --- | --- | --- | --- |
 | Week 1 & 2 | Dec 2 – Dec 23, 2026 | Local test setup, beta testing latest RoboticsAcademy & Monaco 3D circuit, and WSL 2 GPU checks | [Week 1 & 2](weekly_updates/week01_02.md) |
+| Week 3 | Dec 24 – Dec 30, 2026 | Amazon Warehouse beta testing, GitHub issue deduplication, and live verification of unreported bugs | [Week 3](weekly_updates/week03.md) |
